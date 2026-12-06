@@ -4,9 +4,9 @@ A single-image broadsheet newspaper summing up Sunday 6 December 2026:
 one lead story with a numbers box, six featured stories and thirteen
 also-today briefs, plus a Friday-settlement markets ticker.
 
-![make.fun](https://make.fun/badge/news-image-20261206.svg)
-![rank](https://make.fun/badge/news-image-20261206/tululo12/news-image-entry-20261206/rank.svg)
-![reward](https://make.fun/badge/news-image-20261206/tululo12/news-image-entry-20261206/reward.svg)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/tululo12/news-image-entry-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/tululo12/news-image-entry-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 ## How it works
 
